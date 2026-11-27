@@ -425,7 +425,7 @@
   // 402 x 874 screen, seconds into the clip, and how long a hold lasts.
   const TOUCHES = {
     map: [{ t: 2.15, x: 148, y: 453 }, { t: 6.2, x: 201, y: 778 }, { t: 9.2, x: 201, y: 437, hold: 2 }],
-    den: [{ t: 4.52, x: 201, y: 312 }],
+    den: [{ t: 6.15, x: 201, y: 212 }],
     trade: [{ t: 2.93, x: 296, y: 588 }, { t: 6.67, x: 253, y: 801 }, { t: 11.3, x: 106, y: 634 }, { t: 14.33, x: 296, y: 634 }],
     blender: [
       { t: 1.9, x: 51, y: 677 }, { t: 3.77, x: 126, y: 677 }, { t: 5.85, x: 201, y: 677 },
@@ -551,7 +551,7 @@
   /* ---------------- every jelly ---------------- */
   const GLOW = {
     common: 'rgba(153, 204, 255, .3)', rare: 'rgba(255, 140, 26, .32)', epic: 'rgba(184, 71, 255, .36)', sketch: 'rgba(255, 255, 255, .2)',
-    shiny: 'rgba(255, 92, 184, .36)', diamond: 'rgba(173, 237, 255, .4)',
+    shiny: 'rgba(255, 92, 184, .36)', diamond: 'rgba(173, 237, 255, .4)', pro: 'rgba(124, 58, 237, .42)',
   };
 
   function initJellies() {

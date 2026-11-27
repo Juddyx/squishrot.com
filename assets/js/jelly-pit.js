@@ -1916,7 +1916,8 @@
 
     // A mix of jellies and finishes, as a collection has, with a few the same.
     pick(n) {
-      const WEIGHTS = [['common', 30], ['rare', 12], ['epic', 12], ['sketch', 12], ['shiny', 18], ['diamond', 16]];
+      // Pro: the members' own finish, a few among them.
+      const WEIGHTS = [['common', 26], ['rare', 12], ['epic', 12], ['sketch', 12], ['shiny', 16], ['diamond', 14], ['pro', 8]];
       const ids = this.jellies.map(j => j.id).sort(() => Math.random() - 0.5), byId = Object.fromEntries(this.jellies.map(j => [j.id, j]));
       const kinds = [], seen = new Set();
       for (let i = 0; kinds.length < Math.min(n, 32) && i < 400; i++) {

@@ -1,4 +1,4 @@
-/* Generated from the app's characters.json and den-economy.json: every jelly and its finishes (each has all six). */
+/* Generated from the app's characters.json and den-economy.json: every Squishrot and its finishes (all six you can find, plus Pro, the members’ own). */
 window.SQUISH = {
  "finishes": {
   "common": {
@@ -24,6 +24,10 @@ window.SQUISH = {
   "diamond": {
    "label": "Diamond",
    "rate": 90
+  },
+  "pro": {
+   "label": "Pro",
+   "rate": 40
   }
  },
  "jellies": [
@@ -37,7 +41,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -50,7 +55,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -63,7 +69,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -76,7 +83,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -89,7 +97,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -102,7 +111,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -115,7 +125,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -128,7 +139,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -141,7 +153,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -154,7 +167,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -167,7 +181,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -180,7 +195,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -193,7 +209,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -206,7 +223,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -219,7 +237,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -232,7 +251,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -245,7 +265,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -258,7 +279,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -271,7 +293,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -284,7 +307,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -297,7 +321,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -310,7 +335,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -323,7 +349,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -336,7 +363,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -349,7 +377,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -362,7 +391,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -375,7 +405,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   },
   {
@@ -388,7 +419,8 @@ window.SQUISH = {
     "epic",
     "sketch",
     "shiny",
-    "diamond"
+    "diamond",
+    "pro"
    ]
   }
  ]

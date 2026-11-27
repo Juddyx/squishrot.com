@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Squishrot Leaderboard</title>
-  <meta name="description" content="How the Squishrot leaderboard works: points for every jelly, trade and streak day, monthly seasons and the cups they award.">
+  <meta name="description" content="How the Squishrot leaderboard works: points for every Squishrot, trade and streak day, monthly seasons and the cups they award.">
   <!-- The App Store link, as on index.html: paste it in both pages once Squishrot is live. -->
   <meta name="app-store-url" content="">
   <link rel="preload" href="assets/fonts/plus-jakarta-sans-800.woff" as="font" type="font/woff" crossorigin>
@@ -58,7 +58,7 @@
     <div class="copy">
       <p class="eyebrow-pill reveal">Leaderboard</p>
       <h1 class="split pro-title" id="leaderboard-title">Climb past every <em class="gold-text">collector</em></h1>
-      <p class="lede reveal">Every collector with a Squishrot account has a place on the world leaderboard. Your score grows with every jelly you find, every trade you finish and every day you keep your streak.</p>
+      <p class="lede reveal">Every collector with a Squishrot account has a place on the world leaderboard. Your score grows with every Squishrot you find, every trade you finish and every day you keep your streak.</p>
       <div class="pro-cta reveal">
         <a class="store-badge" href="#get" data-store><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small data-store-top>Coming soon to the</small><b>App Store</b></span></a>
         <a class="ghost-link" href="#score">How scores work <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -96,7 +96,7 @@
     <h2 class="split" id="score-title">Four things add up</h2>
   </div>
   <div class="wrap perk-grid perk-grid--four">
-    <article class="perk reveal"><i class="perk-ico perk-ico--gem"></i><h3>Your jellies</h3><p>Every jelly you own adds points by its finish, from 90 for a Common to 1,800 for a Diamond.</p></article>
+    <article class="perk reveal"><i class="perk-ico perk-ico--gem"></i><h3>Your Squishrots</h3><p>Every Squishrot you own adds points by its finish, from 90 for a Common to 1,800 for a Diamond.</p></article>
     <article class="perk reveal"><i class="perk-ico perk-ico--xp"></i><h3>Your XP</h3><p>Opening drops, blending and playing earn XP, and all of it counts toward your score.</p></article>
     <article class="perk reveal"><i class="perk-ico perk-ico--trade"></i><h3>Trades</h3><p>240 points for every trade you complete, whichever side of it you were on.</p></article>
     <article class="perk reveal"><i class="perk-ico perk-ico--flame"></i><h3>Your streak</h3><p>55 points for each day of your current streak. Miss a day and the streak, with its points, starts over.</p></article>
@@ -104,7 +104,7 @@
   <div class="wrap split-row score-row">
     <div class="compare-scroll reveal">
       <table class="compare points">
-        <caption class="sr-only">Leaderboard points for one jelly of each finish</caption>
+        <caption class="sr-only">Leaderboard points for one Squishrot of each finish</caption>
         <thead><tr><th scope="col">Finish</th><th scope="col">Points each</th><th scope="col">Worth</th></tr></thead>
         <tbody>
           <tr><th scope="row"><span class="chip chip--common">Common</span></th><td><b>90</b></td><td>–</td></tr>
@@ -113,6 +113,7 @@
           <tr><th scope="row"><span class="chip chip--sketch">Sketch</span></th><td><b>1,100</b></td><td>12.2 Commons</td></tr>
           <tr><th scope="row"><span class="chip chip--shiny">Shiny</span></th><td><b>1,400</b></td><td>15.6 Commons</td></tr>
           <tr><th scope="row"><span class="chip chip--diamond">Diamond</span></th><td><b>1,800</b></td><td>20 Commons</td></tr>
+          <tr><th scope="row"><span class="chip chip--pro">Pro</span></th><td><b>620</b></td><td>6.9 Commons</td></tr>
         </tbody>
       </table>
     </div>
@@ -120,19 +121,20 @@
       <h3>Try it</h3>
       <p>How many of each do you have?</p>
       <div class="score-ins">
-        <label class="score-in"><span class="chip chip--common">Common</span><input type="number" inputmode="numeric" min="0" max="99999" value="40" data-points="90" aria-label="Common jellies"></label>
-        <label class="score-in"><span class="chip chip--rare">Rare</span><input type="number" inputmode="numeric" min="0" max="99999" value="15" data-points="240" aria-label="Rare jellies"></label>
-        <label class="score-in"><span class="chip chip--epic">Epic</span><input type="number" inputmode="numeric" min="0" max="99999" value="5" data-points="620" aria-label="Epic jellies"></label>
-        <label class="score-in"><span class="chip chip--sketch">Sketch</span><input type="number" inputmode="numeric" min="0" max="99999" value="1" data-points="1100" aria-label="Sketch jellies"></label>
-        <label class="score-in"><span class="chip chip--shiny">Shiny</span><input type="number" inputmode="numeric" min="0" max="99999" value="1" data-points="1400" aria-label="Shiny jellies"></label>
-        <label class="score-in"><span class="chip chip--diamond">Diamond</span><input type="number" inputmode="numeric" min="0" max="99999" value="0" data-points="1800" aria-label="Diamond jellies"></label>
+        <label class="score-in"><span class="chip chip--common">Common</span><input type="number" inputmode="numeric" min="0" max="99999" value="40" data-points="90" aria-label="Common Squishrots"></label>
+        <label class="score-in"><span class="chip chip--rare">Rare</span><input type="number" inputmode="numeric" min="0" max="99999" value="15" data-points="240" aria-label="Rare Squishrots"></label>
+        <label class="score-in"><span class="chip chip--epic">Epic</span><input type="number" inputmode="numeric" min="0" max="99999" value="5" data-points="620" aria-label="Epic Squishrots"></label>
+        <label class="score-in"><span class="chip chip--sketch">Sketch</span><input type="number" inputmode="numeric" min="0" max="99999" value="1" data-points="1100" aria-label="Sketch Squishrots"></label>
+        <label class="score-in"><span class="chip chip--shiny">Shiny</span><input type="number" inputmode="numeric" min="0" max="99999" value="1" data-points="1400" aria-label="Shiny Squishrots"></label>
+        <label class="score-in"><span class="chip chip--diamond">Diamond</span><input type="number" inputmode="numeric" min="0" max="99999" value="0" data-points="1800" aria-label="Diamond Squishrots"></label>
+        <label class="score-in"><span class="chip chip--pro">Pro</span><input type="number" inputmode="numeric" min="0" max="99999" value="0" data-points="620" aria-label="Pro Squishrots"></label>
         <label class="score-in"><span class="chip chip--plain">Trades</span><input type="number" inputmode="numeric" min="0" max="99999" value="3" data-points="240" aria-label="Completed trades"></label>
         <label class="score-in"><span class="chip chip--plain">Streak days</span><input type="number" inputmode="numeric" min="0" max="9999" value="7" data-points="55" aria-label="Days in your streak"></label>
       </div>
       <p class="score-total" aria-live="polite"><b id="score-total">0</b><span>points, plus your XP</span></p>
     </div>
   </div>
-  <p class="wrap table-note center reveal">Blending trades three jellies for one rarer one, so it adds XP and a better jelly but not more jelly points: three Shinies (4,200) become one Diamond (1,800).</p>
+  <p class="wrap table-note center reveal">Blending trades three Squishrots for one rarer one, so it adds XP and a better Squishrot but not more Squishrot points: three Shinies (4,200) become one Diamond (1,800).</p>
 </section>
 
 <!-- ============ SEASONS ============ -->
@@ -178,7 +180,7 @@
   <div class="wrap center final-copy">
     <img class="final-icon reveal" src="assets/img/icon.png" alt="" width="132" height="132" loading="lazy">
     <h2 class="split final-title" id="get-title">Your place is waiting</h2>
-    <p class="lede reveal">Find your first jelly, then watch your name climb.</p>
+    <p class="lede reveal">Find your first Squishrot, then watch your name climb.</p>
     <div class="reveal"><a class="store-badge store-badge--lg" href="#get" data-store><svg viewBox="0 0 384 512" aria-hidden="true"><path fill="currentColor" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span><small data-store-top>Coming soon to the</small><b>App Store</b></span></a></div>
     <p class="final-meta reveal">Free · iPhone · In-app purchases</p>
   </div>

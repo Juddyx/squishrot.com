@@ -928,3 +928,21 @@ html.opening-lock, html.opening-lock body { overflow: hidden; }
   .opening-hint { opacity: .8; }
   .opening-breath { animation: none !important; }
 }
+
+/* ---------------- Pro finish, looks and extras (2026-11-27) ---------------- */
+/* The members' own finish: Pro's purple jelly lit in the app's green. */
+.chip--pro { background: radial-gradient(circle at 24% 30%, rgba(255, 255, 255, .5) 0 1px, transparent 1.6px) 0 0 / 15px 12px, linear-gradient(180deg, #7c3aed, #3b1286); color: #eafff1; box-shadow: inset 0 0 0 1.5px #6cffa4, 0 0 14px rgba(108, 255, 164, .32); }
+.dot--pro { --dc: #8b5cf6; }
+.pi-perk--reach { background: radial-gradient(circle at 35% 28%, #bbf7d0, #22c55e 45%, #15803d); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .5), 0 10px 22px -10px rgba(21, 128, 61, .9); }
+/* Pro looks: the six colours a member can pick for their Den and profile. */
+.look-beads { display: flex; gap: 8px; margin-top: 14px; }
+.look-beads i { width: 22px; height: 22px; border-radius: 50%; box-shadow: inset 0 -3px 5px rgba(0, 0, 0, .28), inset 0 2px 2px rgba(255, 255, 255, .5), 0 4px 10px -4px rgba(0, 0, 0, .6); }
+.look-beads i:nth-child(1) { background: radial-gradient(circle at 35% 28%, #b9ffcf, #10ec5c 50%, #008534); }
+.look-beads i:nth-child(2) { background: radial-gradient(circle at 35% 28%, #c9e4ff, #248fff 50%, #05339e); }
+.look-beads i:nth-child(3) { background: radial-gradient(circle at 35% 28%, #ffe6b8, #ff9e14 50%, #9e3800); }
+.look-beads i:nth-child(4) { background: radial-gradient(circle at 35% 28%, #e8dcff, #994cfa 50%, #381480); }
+.look-beads i:nth-child(5) { background: radial-gradient(circle at 35% 28%, #ffd2ea, #ff5cb3 50%, #990f57); }
+.look-beads i:nth-child(6) { background: radial-gradient(circle at 50% 92%, #6bffa3, transparent 55%), radial-gradient(circle at 35% 28%, #dccbff, #8a45fa 50%, #301278); }
+/* What else a member has, under the six perks. */
+.perk-extra { margin-top: 22px; color: var(--dim); font-size: 15px; line-height: 1.55; text-align: center; text-wrap: balance; }
+.perk-extra b { color: var(--text, #fff); }
