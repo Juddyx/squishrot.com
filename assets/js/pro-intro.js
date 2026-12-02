@@ -1,6 +1,6 @@
 /* The Pro page's opening, as the app's Get Pro opens (ProPopScene): "Something special is
    inside", a green-and-purple Pro jelly ball to hold until it pops; then a flash with PRO
-   stamped on it, a flood of jelly, and Pro's six perks flying out to "Unlock Squishrot Pro".
+   stamped on it, a flood of jelly, and Pro's four perks flying out to "Unlock Squishrot Pro".
    Plays the first time the page opens in a visit (the inline script before it decides), can be
    skipped, and comes back with any [data-pro-intro] button. Reduced motion opens on the perks.
    Its words are jelly: gummy letters on springs that drop, ripple and wobble (see `jelly`). */

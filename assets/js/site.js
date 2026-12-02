@@ -424,18 +424,21 @@
   // fingertip shows every tap and hold at the moment the recording has it: points on the
   // 402 x 874 screen, seconds into the clip, and how long a hold lasts.
   const TOUCHES = {
-    map: [{ t: 2.15, x: 148, y: 453 }, { t: 6.2, x: 201, y: 778 }, { t: 9.2, x: 201, y: 437, hold: 2 }],
-    den: [{ t: 6.15, x: 201, y: 212 }],
-    trade: [{ t: 2.93, x: 296, y: 588 }, { t: 6.67, x: 253, y: 801 }, { t: 11.3, x: 106, y: 634 }, { t: 14.33, x: 296, y: 634 }],
+    map: [{ t: 2.4, x: 244, y: 546 }, { t: 4.65, x: 201, y: 780 }, { t: 6.55, x: 201, y: 437, hold: 1.75 }],
+    den: [{ t: 5.9, x: 201, y: 249 }],
+    trade: [{ t: 2.15, x: 296, y: 588 }],
     blender: [
-      { t: 1.9, x: 51, y: 677 }, { t: 3.77, x: 126, y: 677 }, { t: 5.85, x: 201, y: 677 },
-      { t: 9.49, x: 201, y: 533 }, { t: 16.5, x: 201, y: 437, hold: 2 },
+      { t: 0.6, x: 349, y: 611 }, { t: 1.85, x: 51, y: 676 }, { t: 3.4, x: 126, y: 676 }, { t: 4.5, x: 201, y: 676 },
+      { t: 6.65, x: 201, y: 532 }, { t: 14.9, x: 201, y: 430, hold: 2.1 },
     ],
-    leaderboard: [{ t: 6.06, x: 201, y: 700 }],
-    pro: [{ t: 1.45, x: 201, y: 380, hold: 1.45 }],
+    leaderboard: [{ t: 5.85, x: 201, y: 700 }, { t: 9.1, x: 201, y: 147 }],
+    pro: [
+      { t: 1.05, x: 201, y: 390, hold: 1.75 }, { t: 6.7, x: 201, y: 805 }, { t: 11.65, x: 201, y: 805 },
+      { t: 16.75, x: 201, y: 805 }, { t: 21.35, x: 201, y: 805 },
+    ],
   };
   const LABELS = {
-    map: 'opening a drop', den: 'the Den', trade: 'making an offer', blender: 'the Blender',
+    map: 'opening a drop', den: 'the Den', trade: 'a Diamond listing', blender: 'the Blender',
     leaderboard: 'the leaderboard', pro: 'Squishrot Pro',
   };
 
