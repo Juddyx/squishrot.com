@@ -424,17 +424,17 @@
   // fingertip shows every tap and hold at the moment the recording has it: points on the
   // 402 x 874 screen, seconds into the clip, and how long a hold lasts.
   const TOUCHES = {
-    map: [{ t: 2.4, x: 175, y: 480 }, { t: 4.7, x: 201, y: 780 }, { t: 6.9, x: 201, y: 437, hold: 1.45 }],
+    map: [{ t: 2.4, x: 86, y: 537 }, { t: 4.7, x: 201, y: 780 }, { t: 6.9, x: 201, y: 437, hold: 1.42 }],
     den: [{ t: 5.5, x: 201, y: 218 }],
     trade: [{ t: 2.15, x: 296, y: 588 }],
     blender: [
-      { t: 0.6, x: 349, y: 611 }, { t: 2.1, x: 52, y: 676 }, { t: 3.5, x: 127, y: 676 }, { t: 4.75, x: 201, y: 676 },
-      { t: 6.8, x: 197, y: 534 }, { t: 15.6, x: 201, y: 430, hold: 1.45 },
+      { t: 1.18, x: 356, y: 603 }, { t: 2.61, x: 51, y: 673 }, { t: 4.05, x: 126, y: 673 }, { t: 5.37, x: 200, y: 673 },
+      { t: 7.53, x: 200, y: 527 }, { t: 16.2, x: 200, y: 431, hold: 1.45 },
     ],
-    leaderboard: [{ t: 5.85, x: 201, y: 700 }, { t: 9.1, x: 201, y: 147 }],
+    leaderboard: [{ t: 5.5, x: 201, y: 700 }, { t: 8.55, x: 201, y: 147 }],
     pro: [
-      { t: 1.2, x: 201, y: 390, hold: 1.4 }, { t: 7.05, x: 201, y: 805 }, { t: 11.65, x: 201, y: 805 },
-      { t: 16.3, x: 201, y: 805 }, { t: 21.2, x: 201, y: 805 },
+      { t: 1.2, x: 201, y: 390, hold: 1.4 }, { t: 7.05, x: 201, y: 805 }, { t: 11.67, x: 201, y: 805 },
+      { t: 16.38, x: 201, y: 805 }, { t: 21.29, x: 201, y: 805 },
     ],
   };
   const LABELS = {
